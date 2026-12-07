@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" aria-label="原创星夜照片占位图">
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#182741"/><stop offset=".6" stop-color="#73536e"/><stop offset="1" stop-color="#a97a7e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h720v720H0z"/>
+  <path d="M0 483 78 417l78 38 94-88 92 69 82-36 105 66 133-112 58 40v326H0Z" fill="#3e405d"/>
+  <path d="m0 533 129-91 140 102 100-54 98 71 107-79 146 60v178H0Z" fill="#283650"/>
+  <path d="m0 595 103-51 137 77 147 40 121-122 98 40 114 56v85H0Z" fill="#1d2a43"/>
+  <path d="M515 226a37 37 0 0 1-45-47 38 38 0 1 0 45 47Z" fill="#f6d7ac"/>
+  <g fill="#f6d7ac">
+    <path d="m166 216 2 8 8 2-8 2-2 8-2-8-8-2 8-2zM586 298l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+    <circle cx="208" cy="301" r="2.2"/><circle cx="251" cy="220" r="2"/><circle cx="307" cy="291" r="2.5"/>
+    <circle cx="380" cy="204" r="2.2"/><circle cx="443" cy="278" r="2"/><circle cx="560" cy="223" r="2"/>
+  </g>
+</svg>

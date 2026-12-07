@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1428">
+  <meta name="description" content="肥肥要快乐哦">
+  <title>给肥肥 ♡</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="settings.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <clipPath id="heart-cut" clipPathUnits="objectBoundingBox">
+        <path d="M.5 .901 C.409 .809 .086 .593 .086 .352 C.086 .119 .355 .052 .5 .274 C.645 .052 .914 .119 .914 .352 C.914 .593 .591 .809 .5 .901 Z"/>
+      </clipPath>
+      <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/></symbol>
+      <symbol id="icon-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="icon-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"/></symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+      <symbol id="icon-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7m2.6-9.6a8.5 8.5 0 0 1 0 12.2"/></symbol>
+      <symbol id="icon-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM17 9l4 6m0-6-4 6"/></symbol>
+      <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6m18-12-7 7M3 21l7-7"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M12 21C9 18.4 2 13.8 2 8.3 2 3.3 8.2 1.5 12 6c3.8-4.5 10-2.7 10 2.3 0 5.5-7 10.1-10 12.7Z"/></symbol>
+    </defs>
+  </svg>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="photo-sky" aria-hidden="true">
+    <img id="backdrop-first" alt="">
+    <img id="backdrop-second" alt="">
+  </div>
+  <div class="starlight" aria-hidden="true">
+    <svg class="sky-moon" viewBox="0 0 42 42"><path d="M27 3a18 18 0 1 0 12 28A18 18 0 0 1 27 3Z"/></svg>
+    <span style="--x: 11%; --y: 15%; --phase: -2s"></span>
+    <span style="--x: 37%; --y: 9%; --phase: -7s"></span>
+    <span style="--x: 71%; --y: 18%; --phase: -4s"></span>
+    <span style="--x: 91%; --y: 34%; --phase: -1s"></span>
+    <span style="--x: 8%; --y: 48%; --phase: -6s"></span>
+    <span style="--x: 55%; --y: 44%; --phase: -3s"></span>
+    <span style="--x: 81%; --y: 69%; --phase: -8s"></span>
+    <span style="--x: 19%; --y: 84%; --phase: -5s"></span>
+    <span style="--x: 65%; --y: 92%; --phase: -6s"></span>
+    <span style="--x: 5%; --y: 36%; --phase: -3s"></span>
+    <span style="--x: 96%; --y: 56%; --phase: -7s"></span>
+    <span style="--x: 33%; --y: 66%; --phase: -5s"></span>
+    <span style="--x: 88%; --y: 80%; --phase: -2s"></span>
+    <svg class="sky-heart" style="--x: 18%; --y: 26%; --phase: -4s"><use href="#icon-heart"/></svg>
+    <svg class="sky-heart" style="--x: 86%; --y: 46%; --phase: -8s"><use href="#icon-heart"/></svg>
+    <svg class="sky-heart" style="--x: 77%; --y: 85%; --phase: -1s"><use href="#icon-heart"/></svg>
+  </div>
+  <div class="meteor-sky" aria-hidden="true">
+    <svg class="constellation constellation-west" viewBox="0 0 110 120">
+      <path d="M10 103 35 66 61 80 78 34 102 13M35 66 22 29"/>
+      <circle cx="10" cy="103" r="2"/><circle cx="35" cy="66" r="2.8"/><circle cx="61" cy="80" r="2"/>
+      <circle cx="78" cy="34" r="2.5"/><circle cx="102" cy="13" r="2"/><circle cx="22" cy="29" r="2"/>
+    </svg>
+    <svg class="constellation constellation-east" viewBox="0 0 110 120">
+      <path d="M17 29 47 12 78 45 63 87 95 109M47 12 63 87"/>
+      <circle cx="17" cy="29" r="2"/><circle cx="47" cy="12" r="2.8"/><circle cx="78" cy="45" r="2"/>
+      <circle cx="63" cy="87" r="2.5"/><circle cx="95" cy="109" r="2"/>
+    </svg>
+    <i style="--x: 77%; --y: 10%; --delay: -.35s; --tail: 104px"></i>
+    <i style="--x: 32%; --y: 24%; --delay: -3s; --tail: 66px"></i>
+    <i style="--x: 96%; --y: 37%; --delay: -6s; --tail: 88px"></i>
+    <i style="--x: 82%; --y: 64%; --delay: -8.5s; --tail: 76px"></i>
+    <i style="--x: 32%; --y: 72%; --delay: -11.5s; --tail: 62px"></i>
+    <i style="--x: 54%; --y: 49%; --delay: -2.1s; --tail: 49px"></i>
+    <i style="--x: 98%; --y: 77%; --delay: -13.1s; --tail: 58px"></i>
+  </div>
+  <div id="tap-effects" class="tap-effects" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <button type="button" id="music-button" class="icon-button music-button" aria-controls="music-panel" aria-expanded="false" aria-label="音乐" title="音乐">
+      <svg><use href="#icon-music"/></svg>
+    </button>
+    <section id="music-panel" class="music-panel" aria-label="背景音乐" hidden>
+      <div class="panel-header">
+        <div><p class="track-name">永不失联的爱</p><p class="track-artist">单依纯</p></div>
+        <button type="button" id="close-music" class="icon-button" aria-label="关闭音乐面板" title="关闭音乐面板"><svg><use href="#icon-close"/></svg></button>
+      </div>
+      <div class="local-controls">
+        <button type="button" id="play" class="icon-button" aria-label="播放" title="播放"><svg><use href="#icon-play"/></svg></button>
+        <button type="button" id="mute" class="icon-button" aria-label="静音" title="静音"><svg><use href="#icon-volume"/></svg></button>
+      </div>
+      <p id="music-status" class="music-status" role="status"></p>
+    </section>
+  </header>
+
+  <main id="experience" class="experience">
+    <span class="star-mark" aria-hidden="true">✦</span>
+    <div id="stage" class="stage">
+      <canvas id="heart-canvas" aria-hidden="true"></canvas>
+      <button type="button" id="heart-hit" class="heart-hit" aria-label="点亮爱心"></button>
+      <div id="dedication" class="dedication">
+        <h1 id="wish">肥肥要快乐哦</h1>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="start" type="button" class="start"><span aria-hidden="true">✧</span> 点亮爱心</button>
+    </div>
+
+    <section id="album" class="album" aria-label="照片相册" hidden>
+      <figure class="photo-print">
+        <button id="photo-preview" class="photo-preview" type="button" aria-label="查看完整照片">
+          <img id="photo-first" alt="">
+          <img id="photo-second" alt="">
+        </button>
+        <figcaption class="print-caption" aria-live="polite">
+          <svg class="photo-heart" aria-hidden="true"><use href="#icon-heart"/></svg>
+          <p id="caption"></p>
+        </figcaption>
+      </figure>
+      <nav id="gallery" class="gallery" aria-label="照片" hidden>
+        <button id="previous" type="button" class="icon-button" aria-label="上一张" title="上一张"><svg><use href="#icon-left"/></svg></button>
+        <span id="counter" class="photo-detail" aria-live="polite"></span>
+        <button id="next" type="button" class="icon-button" aria-label="下一张" title="下一张"><svg><use href="#icon-right"/></svg></button>
+        <button id="autoplay" type="button" class="icon-button" aria-label="暂停轮播" title="暂停轮播"><svg><use href="#icon-pause"/></svg></button>
+        <button id="expand" type="button" class="icon-button expand" aria-label="查看完整照片" title="查看完整照片"><svg><use href="#icon-expand"/></svg></button>
+      </nav>
+    </section>
+
+    <footer class="message">
+      <p id="blessing">希望我的肥肥天天开心，还有爱我哦！</p>
+      <p class="signature" id="signature"></p>
+    </footer>
+  </main>
+
+  <dialog id="viewer" class="viewer" aria-label="完整照片">
+    <div class="viewer-inner">
+      <button id="close-viewer" type="button" class="icon-button viewer-close" aria-label="关闭照片" title="关闭照片" autofocus><svg><use href="#icon-close"/></svg></button>
+      <img id="viewer-image" alt="">
+      <div class="viewer-controls">
+        <button id="viewer-previous" type="button" class="icon-button" aria-label="上一张" title="上一张"><svg><use href="#icon-left"/></svg></button>
+        <p id="viewer-counter"></p>
+        <button id="viewer-next" type="button" class="icon-button" aria-label="下一张" title="下一张"><svg><use href="#icon-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <audio id="audio" loop preload="none"></audio>
+</body>
+</html>
